@@ -1,0 +1,37 @@
+/* Dashboard Styles */
+.clickable-alert {
+  transition: all 0.3s ease;
+}
+.clickable-alert:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.badge-safe { background: #28a745; color: white; }
+.badge-warning-state { background: #fd7e14; color: white; }
+.badge-fail { background: #dc3545; color: white; }
+.risk-bar {
+  height: 8px;
+  background: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.risk-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #dc3545 0%, #fd7e14 50%, #28a745 100%);
+  transition: width 0.5s ease;
+}
+.health-gauge {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+.gauge-circle {
+  fill: none;
+  stroke-width: 12;
+}
+.gauge-bg { stroke: #e9ecef; }
+.gauge-fill { stroke: #28a745; stroke-linecap: round; transition: stroke-dasharray 1s; }
+.modal-xl { max-width: 90%; }
+.pagination-custom .page-link { border-radius: 0.5rem; }
+.export-btn { background: #17a2b8; border-color: #17a2b8; }
+

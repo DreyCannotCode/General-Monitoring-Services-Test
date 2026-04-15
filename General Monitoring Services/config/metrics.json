@@ -1,0 +1,49 @@
+{
+  "metrics": [
+    {
+      "name": "metric_1",
+      "label": "Equipment Health",
+      "description": "Overall equipment health status (0-100)",
+      "type": "health",
+      "scoring": "ideal_range",
+      "ideal_min": 40,
+      "ideal_max": 80,
+      "good_threshold": 60,
+      "bad_threshold": 30,
+      "unit": "%"
+    },
+    {
+      "name": "metric_2",
+      "label": "Resource Utilization",
+      "description": "Resource usage percentage (0-100)",
+      "type": "utilization",
+      "scoring": "lower_is_better",
+      "good_threshold": 50,
+      "bad_threshold": 85,
+      "unit": "%"
+    },
+    {
+      "name": "metric_3",
+      "label": "System Stability",
+      "description": "System stability indicator (0-100)",
+      "type": "stability",
+      "scoring": "higher_is_better",
+      "good_threshold": 70,
+      "bad_threshold": 30,
+      "unit": "%"
+    }
+  ],
+  "prediction_model": {
+    "type": "xgboost",
+    "target": "will_fail_24h",
+    "failure_threshold": 0.5,
+    "high_risk_threshold": 0.7,
+    "critical_risk_threshold": 0.9
+  },
+  "dashboard": {
+    "refresh_interval_ms": 5000,
+    "show_all_metrics": true,
+    "show_failure_risk": true,
+    "enable_predictions": true
+  }
+}
